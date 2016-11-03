@@ -10,22 +10,17 @@ DRAFT
 ## Cvičení
 
 ### Harmonie
-> xsa
-> saxx
-- Hledame akord
+- Házím smyčku - 
+- Chytám smyčku - 
 
 ### Melodie
-> xsa
-> saxx
-- xyz
 
 ### Rytmus
-> xsa
-> saxx
+- Vláček
 
 ### Tvorba
-> xsa
-> saxx
+- Povídání 
+- saxx
 
 
 
